@@ -1,3 +1,4 @@
+import layoutLabImage from '../assets/projects/layout-lab.png'
 import swatchproofImage from '../assets/projects/swatchproof.png'
 
 export type Project = {
@@ -22,6 +23,18 @@ export const projects: Project[] = [
     image: {
       src: swatchproofImage,
       alt: 'Swatchproof showing a rose color palette and light and dark interface previews',
+    },
+  },
+  {
+    title: 'Layout Lab',
+    description:
+      'A flexbox playground: change any container setting, watch the layout respond, and copy the matching CSS. Built with fully keyboard and screen reader friendly controls.',
+    tags: ['React', 'TypeScript', 'CSS'],
+    link: 'https://kyungkwon01.github.io/layout-lab/',
+    repo: 'https://github.com/kyungkwon01/layout-lab',
+    image: {
+      src: layoutLabImage,
+      alt: 'Layout Lab with flexbox controls on the left and twelve colored boxes wrapped onto two centered lines',
     },
   },
 ]
