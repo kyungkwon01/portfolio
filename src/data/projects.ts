@@ -1,4 +1,5 @@
 import layoutLabImage from '../assets/projects/layout-lab.png'
+import patchwatchImage from '../assets/projects/patchwatch.png'
 import swatchproofImage from '../assets/projects/swatchproof.png'
 
 export type Project = {
@@ -35,6 +36,18 @@ export const projects: Project[] = [
     image: {
       src: layoutLabImage,
       alt: 'Layout Lab with layout presets across the top, flexbox controls on the left, and six cards wrapping onto two rows beside labelled axis arrows',
+    },
+  },
+  {
+    title: 'Patchwatch',
+    description:
+      "Shows what changed in League of Legends between any two patches, using Riot's public Data Dragon API: champion stats and ability cooldowns, item costs and stats, and item text with the changed words highlighted.",
+    tags: ['React', 'TypeScript', 'REST API'],
+    link: 'https://kyungkwon01.github.io/patchwatch/',
+    repo: 'https://github.com/kyungkwon01/patchwatch',
+    image: {
+      src: patchwatchImage,
+      alt: 'Patchwatch comparing patch 16.20 with 16.23, with champion cards for Azir, Darius and Jinx showing stat and ability changes marked Buff or Nerf',
     },
   },
 ]
